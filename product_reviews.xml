@@ -5,6 +5,22 @@
 <publisher><name>Great Call Athletics</name><favicon>https://greatcallathletics.com/favicon.ico</favicon></publisher>
 <reviews>
 <review>
+  <review_id>1487367137</review_id>
+  <reviewer><name is_anonymous="false">Joseph Otero</name></reviewer>
+  <review_timestamp>2026-12-31T21:45:06+00:00</review_timestamp>
+  <title>Great Ball / Great Price</title>
+  <content>I was able to pickup this awesome ball at a great price. Will definitely keep visiting this site for more great deals</content>
+  <review_url type="group">https://greatcallathletics.com/products/900-global-vengeance-bowling-ball</review_url>
+  <ratings><overall min="1" max="5">5</overall></ratings>
+  <products><product>
+    <product_ids><gtins><gtin>887970753064</gtin><gtin>887970753095</gtin><gtin>887970753125</gtin><gtin>887970753156</gtin><gtin>887970753170</gtin></gtins><mpns><mpn>BBMGRR12</mpn><mpn>BBMGRR13</mpn><mpn>BBMGRR14</mpn><mpn>BBMGRR15</mpn><mpn>BBMGRR16</mpn></mpns><brands><brand>900 Global</brand></brands></product_ids>
+    <product_name>900 Global Vengeance Bowling Ball</product_name>
+    <product_url>https://greatcallathletics.com/products/900-global-vengeance-bowling-ball</product_url>
+  </product></products>
+  <is_spam>false</is_spam>
+  <collection_method>unsolicited</collection_method>
+</review>
+<review>
   <review_id>1485813517</review_id>
   <reviewer><name is_anonymous="false">Ryan Marciniszyn</name></reviewer>
   <review_timestamp>2026-12-30T19:21:56+00:00</review_timestamp>
@@ -126,7 +142,7 @@
   <ratings><overall min="1" max="5">1</overall></ratings>
   <products><product>
     <product_ids><gtins><gtin>5060167480546</gtin></gtins><brands><brand>Giggle Novelties</brand></brands></product_ids>
-    <product_name>Liquid Ass Novelty Stink Spray, Single Mister Bottle</product_name>
+    <product_name>LIQUID ASS Stink Fart Spray Mister Bottle - Prank Gag Joke 🚨</product_name>
     <product_url>https://greatcallathletics.com/products/liquid-ass-stink-fart-spray-mister-bottle-prank-gag-joke-🚨</product_url>
   </product></products>
   <is_spam>false</is_spam>
@@ -173,7 +189,7 @@
   <review_url type="group">https://greatcallathletics.com/products/06613-140-m-hypercourt-express-2-white-black-mars-red</review_url>
   <ratings><overall min="1" max="5">5</overall></ratings>
   <products><product>
-    <product_ids><gtins><gtin>196483712247</gtin><gtin>196483712254</gtin><gtin>196483712261</gtin><gtin>196483712278</gtin><gtin>196483712285</gtin><gtin>196483712292</gtin><gtin>196483712179</gtin><gtin>196483712186</gtin><gtin>196483712193</gtin><gtin>196483712209</gtin></gtins><brands><brand>K-Swiss US</brand></brands></product_ids>
+    <product_ids><brands><brand>K-Swiss US</brand></brands></product_ids>
     <product_name>06613-140-M | HYPERCOURT EXPRESS 2 | WHITE/BLACK/MARS RED</product_name>
     <product_url>https://greatcallathletics.com/products/06613-140-m-hypercourt-express-2-white-black-mars-red</product_url>
   </product></products>
